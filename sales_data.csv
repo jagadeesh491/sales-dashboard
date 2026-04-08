@@ -1,0 +1,41 @@
+Order Date,Region,Category,Product,Sales,Profit
+2025-01-05,East,Technology,Laptop,55000,8000
+2025-01-10,West,Furniture,Chair,12000,2000
+2025-01-15,South,Office Supplies,Notebook,3000,500
+2025-01-20,North,Technology,Mobile,25000,4000
+2025-01-25,East,Furniture,Table,15000,2500
+2025-02-01,West,Office Supplies,Pen Set,2000,300
+2025-02-03,South,Technology,Tablet,18000,3500
+2025-02-06,North,Furniture,Sofa,30000,5000
+2025-02-10,East,Office Supplies,Files,4000,700
+2025-02-14,West,Technology,Keyboard,5000,1000
+2025-02-18,South,Furniture,Desk,22000,4500
+2025-02-21,North,Office Supplies,Printer Paper,3500,600
+2025-02-25,East,Technology,Monitor,14000,2500
+2025-03-02,West,Furniture,Bookshelf,17000,3000
+2025-03-06,South,Office Supplies,Stapler,1500,200
+2025-03-10,North,Technology,Mouse,2500,500
+2025-03-14,East,Furniture,Cabinet,20000,3500
+2025-03-18,West,Office Supplies,Markers,1800,250
+2025-03-22,South,Technology,Speaker,7000,1200
+2025-03-26,North,Furniture,Bed,45000,7000
+2025-04-01,East,Technology,Smartwatch,11000,1800
+2025-04-04,West,Furniture,Cupboard,27000,4200
+2025-04-08,South,Office Supplies,Envelope,1300,150
+2025-04-12,North,Technology,Printer,16000,2600
+2025-04-16,East,Furniture,Stool,5000,900
+2025-04-20,West,Office Supplies,Highlighter,1200,180
+2025-04-24,South,Technology,Router,9000,1500
+2025-04-28,North,Furniture,Dining Table,38000,6200
+2025-05-02,East,Office Supplies,Register,2200,350
+2025-05-06,West,Technology,Headphones,8000,1300
+2025-05-10,South,Furniture,Wardrobe,34000,5500
+2025-05-14,North,Office Supplies,Calculator,2800,450
+2025-05-18,East,Technology,Projector,26000,4100
+2025-05-22,West,Furniture,TV Stand,14500,2300
+2025-05-26,South,Office Supplies,Glue,900,120
+2025-05-30,North,Technology,Camera,32000,5200
+2025-06-03,East,Furniture,Shoe Rack,9500,1600
+2025-06-07,West,Office Supplies,Whiteboard,6000,950
+2025-06-11,South,Technology,Power Bank,3500,600
+2025-06-15,North,Furniture,Recliner,41000,6800
